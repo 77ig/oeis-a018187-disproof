@@ -1,4 +1,6 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
 version: "v0.4"
+
 project:
   name: "Disproof of Jacobsen's 2016 Matrix-Test Equivalence for OEIS A018187"
   description: >-
@@ -6,22 +8,37 @@ project:
   authors:
     - name: "77ig"
       github: "77ig"
+  license: "MIT"
   responsible_maintainers:
     - name: "77ig"
       github: "77ig"
-  license: "MIT"
+
 classification:
   arxiv:
     - "math.NT"
   msc2020:
     - "11A51"
     - "11B37"
+
 sources:
+  - title: "Counterexample n = 52437986833 refuting the companion-matrix test equivalence for restricted Perrin pseudoprimes"
+    type: "original-proof"
+    relationship: "other"
   - title: "OEIS A018187: Restricted Perrin pseudoprimes (comment by Dana Jacobsen, Aug 3, 2016)"
     authors:
       - name: "Dana Jacobsen"
     id: "https://oeis.org/A018187"
     type: "web post"
-alignment:
-  - informal: "Counterexample n = 52437986833 = 23 * 463 * 1453 * 3389 refuting matrix-test equivalence for restricted Perrin pseudoprimes"
-    formal: "A018187.disproof"
+    relationship: "background"
+
+status:
+  scope: >-
+    Complete formal disproof via n = 52437986833 = 23 * 463 * 1453 * 3389 using only Init.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Quot.sound", "Classical.choice"]
+  review:
+    status: "self-assessed"
+    reviewers:
+      - "77ig"
+    notes: "Compiled cleanly under Lean 4.35.0 (Init only) and verified with leanchecker."
