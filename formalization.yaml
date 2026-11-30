@@ -1,0 +1,27 @@
+version: "v0.4"
+project:
+  name: "Disproof of Jacobsen's 2016 Matrix-Test Equivalence for OEIS A018187"
+  description: >-
+    Self-contained pure-Init Lean 4.35.0 kernel proof refuting Dana Jacobsen's August 2016 conjecture on OEIS A018187 that an unrestricted Perrin pseudoprime n is restricted if and only if M^n = M (mod n) for the Perrin companion matrix M, certified via the explicit composite counterexample n = 52437986833 = 23 * 463 * 1453 * 3389.
+  authors:
+    - name: "77ig"
+      github: "77ig"
+  responsible_maintainers:
+    - name: "77ig"
+      github: "77ig"
+  license: "MIT"
+classification:
+  arxiv:
+    - "math.NT"
+  msc2020:
+    - "11A51"
+    - "11B37"
+sources:
+  - title: "OEIS A018187: Restricted Perrin pseudoprimes (comment by Dana Jacobsen, Aug 3, 2016)"
+    authors:
+      - name: "Dana Jacobsen"
+    id: "https://oeis.org/A018187"
+    type: "web post"
+alignment:
+  - informal: "Counterexample n = 52437986833 = 23 * 463 * 1453 * 3389 refuting matrix-test equivalence for restricted Perrin pseudoprimes"
+    formal: "A018187.disproof"
